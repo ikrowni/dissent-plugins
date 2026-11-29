@@ -74,13 +74,22 @@ function listView() {
             <span>${b.place === 'personal' ? 'Personal: on every server' : 'This server only'} · ${fmtSize(b.size)}
               ${used(b.id).length ? ` · used by ${used(b.id).map(esc).join(', ')}` : ''}</span></div>
           <div class="bk-book-actions">
-            ${myCampaigns().length ? `<select onchange="if(this.value)bookAttach('${esc(b.fileId)}',this.value)" aria-label="Use in a campaign">
-              <option value="">Use in a campaign…</option>${myCampaigns().filter(c => !used(b.id).includes(c.name))
-                .map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select>` : ''}
+            ${attachMenu(b)}
             <button class="btn btn-ghost btn-sm" onclick="bookExport('${esc(b.fileId)}')" title="Save a copy of this book to your device (.lkpack): a backup, or to bring it to another node">Save a copy</button>
             <button class="btn btn-ghost btn-sm" onclick="bookDelete('${esc(b.fileId)}','${esc(b.id)}')" aria-label="Delete ${esc(b.title)}">${icon('trash-2', { size: 14 })}</button>
           </div></div>`).join('')}</div>`}
     ${S.personalError ? `<div class="bk-notice">Your personal library is not available on this server (${esc(S.personalError)}). Books saved to this server still work.</div>` : ''}`;
+}
+/**
+ * "Use in a campaign…" for one library book: only the DM's campaigns that do not have it yet (by id — two campaigns
+ * can share a name). When every one already has it, no menu: a menu with nothing to pick read as "my campaign is
+ * missing" (friend report 2026-11-29 — the book WAS attached; the row's "used by" line already says where).
+ */
+export function attachMenu(b, campaigns = myCampaigns()) {
+  const left = campaigns.filter(c => !(c.books || []).some(x => x.id === b.id));
+  if (!left.length) return '';
+  return `<select onchange="if(this.value)bookAttach('${esc(b.fileId)}',this.value)" aria-label="Use in a campaign">
+              <option value="">Use in a campaign…</option>${left.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select>`;
 }
 const hue = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
 
