@@ -459,6 +459,16 @@ export function sparksStake({ betId, answer, amount, key, reason }) {
   return request('sparks.stake', { betId, answer, amount, key, reason }, INTERACTIVE_TIMEOUT_MS);
 }
 
+/** May this plugin send ME notices and reminders? Dissent's card asks once; { allowed }. Needs members:notify (optional). Your server part sends them. */
+export async function notifyAsk() {
+  try { return await request('notify.ask', {}, INTERACTIVE_TIMEOUT_MS); } catch { return { allowed: false }; }
+}
+
+/** This server's tournaments (needs tournaments:read, quiet). view: list | bracket | live | stats | record; id: tournament or member. */
+export async function tournamentsRead(view, id) {
+  return request('tournaments.read', id ? { view, id } : { view });
+}
+
 export async function storageGetCompanion(registryId, key, scope = 'server') {
   try { const r = await request('storage:get-companion', { registryId, key, scope }); return r?.value ?? null; } catch { return null; }
 }
