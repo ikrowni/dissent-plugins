@@ -152,7 +152,7 @@ function parseRss(body) {
 
 async function fetchAll() {
   const [espnRes, googleBreakingRes, googleInjuryRes] = await Promise.allSettled([
-    Dissent.fetch('https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?limit=20'),
+    Dissent.fetch('https://site.web.api.espn.com/apis/site/v2/sports/mma/ufc/news?limit=20'),
     Dissent.fetch('https://news.google.com/rss/search?q=UFC+MMA+breaking+news&hl=en-US&gl=US&ceid=US:en'),
     Dissent.fetch('https://news.google.com/rss/search?q=UFC+fighter+injury+scratch&hl=en-US&gl=US&ceid=US:en'),
   ]);

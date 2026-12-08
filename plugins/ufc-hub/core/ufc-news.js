@@ -1,6 +1,6 @@
 // core/ufc-news.js — ESPN's MMA news feed.
 //
-// Costs no new permission: it is `site.api.espn.com`, already granted for the event
+// Costs no new permission: it is `site.web.api.espn.com`, already granted for the event
 // index. 20 articles is ~82 KB, well under the 1 MB fetch cap.
 //
 // ⚠️ THIS IS MMA NEWS, NOT UFC NEWS, despite the endpoint path. Measured 2026-08-08: of

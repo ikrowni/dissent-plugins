@@ -5,7 +5,10 @@
 // comments on standings and teamRoster before "simplifying" either.
 import { getJson } from './http.js';
 
-const SITE = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl';
+// ⚠️ site.WEB.api.espn.com, NOT site.api.espn.com. ESPN has refused site.api.espn.com with an
+// Akamai 403 since 2026-12-04 (any User-Agent, from the node and elsewhere); the same paths
+// answer 200 here with the same payloads. Guarded by plugins/espn-host.test.js.
+const SITE = 'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl';
 const CORE = 'https://sports.core.api.espn.com/v2/sports/football/leagues/nfl';
 const WEB  = 'https://site.web.api.espn.com/apis/common/v3/sports/football/nfl';
 const WEB2 = 'https://site.web.api.espn.com/apis/v2/sports/football/nfl';

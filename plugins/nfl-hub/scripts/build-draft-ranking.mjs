@@ -85,7 +85,7 @@ async function deriveByes() {
   let weeksSeen = 0;
   for (let w = 1; w <= 18; w++) {
     const r = await fetch(
-      `https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=${w}&dates=${season}`);
+      `https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=${w}&dates=${season}`);
     if (!r.ok) throw new Error(`bye derivation: week ${w} returned HTTP ${r.status}`);
     const events = (await r.json()).events ?? [];
     if (events.length === 0) throw new Error(`bye derivation: week ${w} returned no games`);

@@ -15,7 +15,7 @@
     "storage:user"
   ],
   "allowed_fetch_domains": [
-    "site.api.espn.com",
+    "site.web.api.espn.com",
     "d29dxerjsp82wz.cloudfront.net",
     "gamma-api.polymarket.com",
     "www.ufc.com"
@@ -125,7 +125,7 @@
     },
     {
       "url": "core/ufc-espn.js",
-      "sha256": "b0bfc0c2d522aebd1bdb4698fb267f6645f6593c057760db15945ebaf65732f9"
+      "sha256": "adcc444fca11439f161a2ac34c1a2c06b9b85ee909661f5a9c8cfcdcfb44933c"
     },
     {
       "url": "core/ufc-event-page.js",
@@ -137,7 +137,7 @@
     },
     {
       "url": "core/ufc-news.js",
-      "sha256": "42ad206c1f96ad2d239018c4d5bcd5a240531f29a5d9b3b4a1ea861ad9e5cef0"
+      "sha256": "b767f1343c6db820767d274dfa38e138b7e2ad254780e36d1dbc98fd009c06ab"
     },
     {
       "url": "core/ui.js",

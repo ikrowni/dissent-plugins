@@ -15,7 +15,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { TEAMS, normalizeAbbr } from '../core/config.js';
 
 const SRC = 'https://api.sleeper.app/v1/players/nfl';
-const ESPN_ROSTER = (slug) => `https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/${slug}/roster`;
+const ESPN_ROSTER = (slug) => `https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/${slug}/roster`;
 const OUT = new URL('../assets/players.index.json', import.meta.url);
 const KEEP = new Set(['QB', 'RB', 'WR', 'TE', 'K', 'DEF', 'DL', 'LB', 'DB']);
 

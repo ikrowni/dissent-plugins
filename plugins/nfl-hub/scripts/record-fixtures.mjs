@@ -8,7 +8,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const OUT = new URL('../tests/fixtures/', import.meta.url);
 const GAME = '401772510'; // DAL @ PHI, 2025 wk1 — 171 plays, 16 drives, 164 wp samples
 const CORE = 'https://sports.core.api.espn.com/v2/sports/football/leagues/nfl';
-const SITE = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl';
+const SITE = 'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl';
 const WEB2 = 'https://site.web.api.espn.com/apis/v2/sports/football/nfl';
 const WEB3 = 'https://site.web.api.espn.com/apis/site/v3/sports/football/nfl';
 const WEB  = 'https://site.web.api.espn.com/apis/common/v3/sports/football/nfl';

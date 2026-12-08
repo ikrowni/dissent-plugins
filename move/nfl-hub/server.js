@@ -3077,7 +3077,7 @@ function backstopKickoffEstimate(seasonStartDate, week) {
 
 // core/league/espn-week.js
 function scoreboardUrl(season, week) {
-  return `https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=${week}&dates=${season}`;
+  return `https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=${week}&dates=${season}`;
 }
 function gamesFromScoreboard(payload) {
   const events = payload?.events;
@@ -3484,7 +3484,7 @@ function requireLeagueId6(payload) {
 }
 
 // server/version.js
-var MODULE_VERSION = "2.47.2";
+var MODULE_VERSION = "2.47.3";
 
 // server/main.js
 var OPS = {

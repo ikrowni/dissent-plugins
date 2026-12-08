@@ -12,7 +12,10 @@
 // The year form fails silently through the proxy. Never build it.
 import { getJson } from './http.js';
 
-const SITE = 'https://site.api.espn.com/apis/site/v2/sports/mma/ufc';
+// ⚠️ site.WEB.api.espn.com, NOT site.api.espn.com. ESPN has refused site.api.espn.com with an
+// Akamai 403 since 2026-12-04 (any User-Agent, from the node and elsewhere); the same paths
+// answer 200 here with the same payloads. Guarded by plugins/espn-host.test.js.
+const SITE = 'https://site.web.api.espn.com/apis/site/v2/sports/mma/ufc';
 
 /** ESPN wants a month as YYYYMM. */
 export function monthKey(d) {

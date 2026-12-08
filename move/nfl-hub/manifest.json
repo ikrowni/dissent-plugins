@@ -1,7 +1,7 @@
 {
   "id": "nfl-hub",
   "name": "NFL Hub",
-  "version": "2.47.2",
+  "version": "2.47.3",
   "description": "A full NFL broadcast center — live game center with drive charts and win probability, around-the-league scoreboard, standings and playoff picture, league leaders, team and player pages, and a Sleeper fantasy command center.",
   "author": "KROWN",
   "public_key": "ed25519:b841fb8c7015bac747a385bd124d466deb3e1b8d4195c8f5543216fac2f88e5e",
@@ -19,7 +19,6 @@
     "members:read"
   ],
   "allowed_fetch_domains": [
-    "site.api.espn.com",
     "sports.core.api.espn.com",
     "site.web.api.espn.com",
     "api.sleeper.app",
@@ -230,7 +229,7 @@
     },
     {
       "url": "core/espn-client.js",
-      "sha256": "dcc9e3a8cc0a2cf9a77508db91630f4125d63b7b7a90c0e30d396383f5b6aa50"
+      "sha256": "39f373a8e96cdb5776e3c58b0fb54d066b954864d411c5d83045ae35bdc22ea2"
     },
     {
       "url": "core/espn-game.js",
@@ -294,7 +293,7 @@
     },
     {
       "url": "core/league/espn-week.js",
-      "sha256": "98e73a9c297c23d89ca48f9a1ef4a92d1d5e574a525d2c9f0a8385d19a27ce83"
+      "sha256": "39d4da6903cbb419aa9121fed451976f249fed083ec20aec342b59fe81350576"
     },
     {
       "url": "core/league/keepers.js",
@@ -446,11 +445,11 @@
     },
     {
       "url": "scripts/build-draft-ranking.mjs",
-      "sha256": "0af2d7816ea202d6910004b2c1c0f9d918431cdfa02b4da6e849eed3ebe36631"
+      "sha256": "9a53ea0d4fd125dce5496e6648d996cf96a4a40c8c5d643bce79d8a98adff073"
     },
     {
       "url": "scripts/build-player-index.mjs",
-      "sha256": "2edf0a6e9d6ca6ed94ce490a98331790a3fc2a45c9cc08252b012cc64e3efcb9"
+      "sha256": "7c697359d3d0c37e058de4a111d4cc0135f3534e73ccb4e143d6e1525e577785"
     },
     {
       "url": "scripts/fetch-fonts.mjs",
@@ -462,7 +461,7 @@
     },
     {
       "url": "scripts/record-fixtures.mjs",
-      "sha256": "c4d390d399ebcbd5d4096f4fd4bb678a9d4b0207eaf9dd760a9380b9f8d9f0cb"
+      "sha256": "5856071ffaba0ed98247f10c941786263ea3189bc706e199b22e64d047d6b6b2"
     },
     {
       "url": "styles/base.css",

@@ -14,7 +14,7 @@
     "fetch:external"
   ],
   "allowed_fetch_domains": [
-    "site.api.espn.com"
+    "site.web.api.espn.com"
   ],
   "config_schema": null,
   "categories": [

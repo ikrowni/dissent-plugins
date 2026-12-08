@@ -7,12 +7,12 @@ afterEach(() => { resetFetcher(); });
 describe('urls', () => {
   it('builds a current-week scoreboard url with no params', () => {
     expect(urls.scoreboard({})).toBe(
-      'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard');
+      'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard');
   });
 
   it('builds a specific week url', () => {
     expect(urls.scoreboard({ season: 2025, seasonType: 2, week: 1 })).toBe(
-      'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2025&seasontype=2&week=1');
+      'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2025&seasontype=2&week=1');
   });
 
   it('builds core-api game urls with the doubled competition id', () => {
@@ -32,7 +32,7 @@ describe('urls', () => {
 
   it('builds the team roster url with roster enabled, since that carries injuries', () => {
     expect(urls.teamRoster(21)).toBe(
-      'https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/21?enable=roster');
+      'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/21?enable=roster');
   });
 
   it('exposes no league-wide injuries builder, because that payload is 8.95 MB', () => {

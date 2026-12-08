@@ -4,7 +4,7 @@ import { scoreboardUrl, gamesFromScoreboard } from './espn-week.js';
 describe('espn-week', () => {
   it('builds the regular-season scoreboard URL', () => {
     expect(scoreboardUrl(2026, 4)).toBe(
-      'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=4&dates=2026');
+      'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=4&dates=2026');
   });
 
   it('maps events to kickoff + completed (shape verified live 2026-10-01, week 3: 16 events)', () => {
